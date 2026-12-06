@@ -1,0 +1,44 @@
+[
+  {
+    "businessName": "La-Di-Da Books & Paper",
+    "outletNumber": "7",
+    "organizationType": "Sole proprietor",
+    "organizationCode": "IS",
+    "city": "Pleasanton",
+    "zip": "78064",
+    "countyCode": "007",
+    "insideCityLimits": false,
+    "naicsCode": "451211",
+    "sector": "Retail trade",
+    "permitIssueDate": "2026-12-05",
+    "firstSalesDate": "2026-12-12"
+  },
+  {
+    "businessName": "Team X-Treme LLC",
+    "outletNumber": "2",
+    "organizationType": "Limited liability company",
+    "organizationCode": "CL",
+    "city": "Houston",
+    "zip": "77074",
+    "countyCode": "101",
+    "insideCityLimits": true,
+    "naicsCode": "441228",
+    "sector": "Retail trade",
+    "permitIssueDate": "2026-12-05",
+    "firstSalesDate": "2026-09-30"
+  },
+  {
+    "businessName": "Fonebox INC",
+    "outletNumber": "2",
+    "organizationType": "Corporation",
+    "organizationCode": "CT",
+    "city": "Houston",
+    "zip": "77081",
+    "countyCode": "101",
+    "insideCityLimits": true,
+    "naicsCode": "541990",
+    "sector": "Professional services",
+    "permitIssueDate": "2026-12-05",
+    "firstSalesDate": "2026-07-01"
+  }
+]
